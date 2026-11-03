@@ -1,141 +1,196 @@
-# Hey, I'm Pushkar Narayan 👋
+<!-- HEADER -->
 
-### Software Developer | Cloud & DevOps | Testing & Automation
+<h1 align="center">Hey there 👋, I'm <span style="color:#00C6FF;">Pushkar Narayan</span></h1>
 
-Building reliable software, automating workflows, and exploring cloud-native technologies.
+<h3 align="center">
+💻 Software Developer | ☁️ Cloud & DevOps | 🧪 Software Testing & Automation | 📊 Data & Analytics
+</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pnarayan-3&color=6C9A9A&style=flat-square&label=Profile+Views" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&center=true&vCenter=true&width=750&color=00C6FF&lines=Building+Scalable+%26+Reliable+Software;Cloud+%7C+DevOps+%7C+Kubernetes+%7C+Automation;Java+%7C+.NET+%7C+Spring+Boot+%7C+AWS;Always+Learning%2C+Building+%26+Improving" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Pnarayan-3&color=0CCAF0&style=plastic&label=Profile+Views">
 </p>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a Computer Science & Information Technology graduate from **ITER, Siksha 'O' Anusandhan University**, with an interest in building scalable, reliable, and maintainable software.
+🎓 **B.Tech Graduate in Computer Science & Information Technology** from **ITER, Siksha 'O' Anusandhan University**
 
-- 💼 Former **Product Development Intern at Dayforce**, working on HCM components, testing, automation, and Agile development.
-- 💻 Interested in software engineering, backend development, distributed systems, and cloud computing.
-- ☁️ Hands-on experience with AWS, Docker, Terraform, Kubernetes, and CI/CD.
-- 🧪 Experienced in unit testing, SpecFlow automation, functional testing, and regression testing.
-- 🚀 Currently exploring cloud-native architecture, Kubernetes, infrastructure automation, and observability.
+💼 **Product Development Intern at Dayforce** — worked on HCM components, unit testing, automation testing, Agile development, debugging, and code reviews.
+
+💻 Interested in **Software Development, Cloud Computing, DevOps, Automation, and Distributed Systems**
+
+☁️ Building hands-on projects with **AWS, Docker, Terraform, Kubernetes, Prometheus, and Grafana**
+
+🧪 Experienced with **Unit Testing, SpecFlow Automation, Functional Testing, Regression Testing, and Software Reliability**
+
+🚀 Currently strengthening my skills in **Cloud-Native Architecture, Kubernetes, Observability, Infrastructure as Code, and Scalable Systems**
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cs,cpp,c,js,python,go,ruby" />
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,cs,cpp,c,javascript" />
+  <img src="https://skillicons.dev/icons?i=ruby,python,go" />
 </p>
 
-### Development
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet,spring,react,nodejs,express,rails,html,css,tailwind,vite" />
+---
+
+### 🌐 Web & Application Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=rails" />
 </p>
 
-### Databases & Analytics
 <p>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+</p>
+
+---
+
+### 🗄️ Databases & Data Analytics
+
+<p align="left">
   <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-  <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=flat-square&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
 </p>
 
-### Cloud & DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,jenkins,githubactions,linux,git,github,gitlab" />
+  <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/DAX-000000?style=for-the-badge&logo=microsoft&logoColor=white"/>
 </p>
 
-### Monitoring & Observability
-<p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana" />
-  <img src="https://img.shields.io/badge/Amazon%20EventBridge-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+---
+
+### ☁️ Cloud, DevOps & Infrastructure
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,aws,docker,terraform,ansible,kubernetes,git,github,gitlab,jenkins,githubactions" />
 </p>
 
-### Testing & Quality Engineering
-<p>
-  <img src="https://img.shields.io/badge/Unit%20Testing-6DB33F?style=flat-square&logo=checkmarx&logoColor=white" />
-  <img src="https://img.shields.io/badge/SpecFlow-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Katalon-00AEEF?style=flat-square&logoColor=white" />
+---
+
+### 📊 Monitoring & Observability
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/icon/color/prometheus-icon-color.svg" width="48" title="Prometheus" />
+  <img src="https://www.svgrepo.com/show/448228/grafana.svg" width="48" title="Grafana" />
+  <img src="https://awsfundamentals.com/assets/aws-icons/Arch_Amazon-EventBridge_64.svg" width="48" title="Amazon EventBridge" />
+  <img src="https://cdn.simpleicons.org/jira/0052CC" width="48" title="Jira" />
 </p>
 
-### Hardware & IoT
+---
+
+### 🧪 Testing & Quality
+
 <p>
+  <img src="https://img.shields.io/badge/Unit%20Testing-6DB33F?style=for-the-badge&logo=checkmarx&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SpecFlow-5C2D91?style=for-the-badge&logo=.net&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Katalon-00AEEF?style=for-the-badge&logoColor=white"/>
+</p>
+
+---
+
+### ⚙️ Hardware & IoT
+
+<p align="left">
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
 </p>
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### ☸️ Kubernetes Monitoring & Observability
-`Kubernetes` `Docker` `Prometheus` `Grafana`
+### ☸️ Kubernetes Monitoring 
 
-- Deployed containerized applications using Kubernetes Deployments and Services.
-- Configured Prometheus for application and cluster monitoring.
-- Created Grafana dashboards to visualize application and infrastructure metrics.
-- Explored Kubernetes networking, service discovery, and observability.
+**Minikube • Docker • Kubernetes • Prometheus • Grafana**
 
-### ☁️ Multi-Environment AWS Infrastructure
-`AWS` `Terraform` `Infrastructure as Code`
+* Deployed a containerized application on Kubernetes using Deployments and Services.
+* Configured **Prometheus** for application and cluster monitoring.
+* Built **Grafana dashboards** for visualizing system and application metrics.
+* Practiced Kubernetes networking, service discovery, containerization, and observability.
 
-- Designed separate Development, Staging, and Production VPC environments.
-- Implemented reusable Terraform modules for infrastructure provisioning.
-- Practiced repeatable and consistent infrastructure deployments.
+---
+
+### ☁️ Multi-Environment AWS VPC using Terraform
+
+**AWS • Terraform • Infrastructure as Code**
+
+* Designed separate **Development, Staging, and Production** VPC environments.
+* Used reusable Terraform modules to provision cloud infrastructure.
+* Applied Infrastructure-as-Code practices for consistent and repeatable deployments.
+
+---
 
 ### 🐳 Seminar Attendance Web Application
-`AWS EC2` `Docker` `Terraform` `Nginx` `Node.js` `MySQL` `Bash`
 
-- Built and deployed a two-tier web application on AWS EC2.
-- Containerized application services using Docker.
-- Automated infrastructure provisioning with Terraform.
-- Configured Nginx as a reverse proxy for the Node.js backend.
-- Used Bash scripts to automate deployment tasks.
+**AWS • EC2 • Docker • Terraform • Nginx • Node.js • MySQL • Bash**
+
+* Built and deployed a two-tier web application on AWS EC2.
+* Containerized application services using Docker.
+* Automated infrastructure provisioning using Terraform.
+* Configured Nginx as a reverse proxy for the Node.js backend.
+* Used Bash scripting to automate deployment and infrastructure tasks.
+
+---
 
 ### 📊 Smart Healthcare Insights
-`Power BI` `DAX` `Data Analytics`
 
-- Developed an interactive healthcare analytics dashboard.
-- Created DAX measures to generate meaningful insights.
-- Designed visualizations to analyze trends and key performance indicators.
+**Power BI • DAX • Data Analytics**
+
+* Developed an interactive healthcare analytics dashboard.
+* Created DAX measures for meaningful business and healthcare insights.
+* Designed visualizations to analyze trends and key performance indicators.
+
+---
 
 ### 🏦 Banking Management System
-`Java` `JDBC` `Oracle Database`
 
-- Developed a Java-based banking management application.
-- Integrated Oracle Database using JDBC.
-- Implemented database-driven banking operations.
+**Java • JDBC • Oracle Database**
 
----
-
-## Current Areas of Focus
-
-| Domain | Technologies |
-|:--|:--|
-| Cloud Computing | AWS, EC2, S3, VPC, EKS |
-| Containerization | Docker, Kubernetes |
-| Infrastructure as Code | Terraform, Ansible |
-| CI/CD | Jenkins, GitHub Actions |
-| Observability | Prometheus, Grafana |
-| Quality Engineering | JUnit, SpecFlow, Automation |
+* Developed a Java-based banking management application.
+* Integrated Oracle Database using JDBC.
+* Implemented database-driven operations for managing banking workflows.
 
 ---
 
-## GitHub Statistics
+## 🧠 Areas of Interest
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Pnarayan-3&show_icons=true&theme=transparent&hide_border=true&title_color=6C9A9A&icon_color=6C9A9A&text_color=8B949E" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pnarayan-3&layout=compact&theme=transparent&hide_border=true&title_color=6C9A9A&text_color=8B949E" />
-</p>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Pnarayan-3&theme=transparent&hide_border=true&ring=6C9A9A&fire=6C9A9A&currStreakLabel=6C9A9A" />
-</p>
-
+```text
+Software Development
+        ↓
+Cloud Computing → AWS → Docker → Kubernetes
+        ↓
+DevOps → Terraform → Automation → CI/CD
+        ↓
+Observability → Prometheus → Grafana → Reliability
+        ↓
+Testing → Unit Testing → Automation → Quality
+```
 ---
 
+## 📊 GitHub Insights
+
 <p align="center">
-  <i>Build thoughtfully. Automate intelligently. Keep learning.</i>
+  <img 
+    src="https://streak-stats.demolab.com?user=Pnarayan-3&theme=tokyonight&hide_border=true" 
+    width="495" 
+    alt="GitHub Contribution Streak"
+  />
 </p>
+
+<p align="center">
+  <b>✨ Build. Automate. Learn. Improve. ✨</b>
+</p>
+
+this is my current github readme landing page can you make this attractive and soothing
