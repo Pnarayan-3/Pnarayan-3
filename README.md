@@ -169,6 +169,8 @@
 ```text
 Software Development
         ↓
+System Design
+        ↓
 Cloud Computing → AWS → Docker → Kubernetes
         ↓
 DevOps → Terraform → Automation → CI/CD
