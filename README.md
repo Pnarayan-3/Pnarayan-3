@@ -184,15 +184,20 @@ Testing → Unit Testing → Automation → Quality
 ## 📊 GitHub Insights
 
 <p align="center">
+  <p align="center">
+  <img src="https://streak-stats.demolab.com?user=Pnarayan-3&theme=transparent&hide_border=true&ring=6C9A9A&fire=6C9A9A&currStreakLabel=6C9A9A" />
+</p>
   <img 
     src="https://streak-stats.demolab.com?user=Pnarayan-3&theme=tokyonight&hide_border=true" 
     width="495" 
     alt="GitHub Contribution Streak"
   />
 </p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pnarayan-3&theme=github_dark" width="95%" />
+</p>
 
 <p align="center">
   <b>✨ Build. Automate. Learn. Improve. ✨</b>
 </p>
 
-this is my current github readme landing page can you make this attractive and soothing
