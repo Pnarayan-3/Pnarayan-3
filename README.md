@@ -1,170 +1,168 @@
-<!-- HEADER -->
+<div align="center">
 
-<h1 align="center">Hey there 👋, I'm <span style="color:#00C6FF;">Pushkar Narayan</span></h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,100:00C6FF&height=220&section=header&text=Pushkar%20Narayan&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=Software%20Developer%20%7C%20Cloud%20%26%20DevOps%20%7C%20Automation&descAlignY=68&descSize=18" width="100%" />
 
-<h3 align="center">
-💻 Software Developer | ☁️ Cloud & DevOps | 🧪 Software Testing & Automation | 📊 Data & Analytics
-</h3>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=800&lines=Building+Scalable+%26+Reliable+Software;Cloud+%7C+DevOps+%7C+Kubernetes+%7C+Automation;Java+%7C+.NET+%7C+Spring+Boot+%7C+AWS;Always+Learning%2C+Building+%26+Improving" alt="Typing animation" />
+</a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&center=true&vCenter=true&width=750&color=00C6FF&lines=Building+Scalable+%26+Reliable+Software;Cloud+%7C+DevOps+%7C+Kubernetes+%7C+Automation;Java+%7C+.NET+%7C+Spring+Boot+%7C+AWS;Always+Learning%2C+Building+%26+Improving" />
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pnarayan-3&color=0CCAF0&style=plastic&label=Profile+Views">
-</p>
+<img src="https://komarev.com/ghpvc/?username=Pnarayan-3&color=0CCAF0&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 💻 Software Developer • ☁️ Cloud & DevOps • 🧪 Testing & Automation • 📊 Data & Analytics
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-🎓 **B.Tech Graduate in Computer Science & Information Technology** from **ITER, Siksha 'O' Anusandhan University**
-
-💼 **Product Development Intern at Dayforce** — worked on HCM components, unit testing, automation testing, Agile development, debugging, and code reviews.
-
-💻 Interested in **Software Development, Cloud Computing, DevOps, Automation, and Distributed Systems**
-
-☁️ Building hands-on projects with **AWS, Docker, Terraform, Kubernetes, Prometheus, and Grafana**
-
-🧪 Experienced with **Unit Testing, SpecFlow Automation, Functional Testing, Regression Testing, and Software Reliability**
-
-🚀 Currently strengthening my skills in **Cloud-Native Architecture, Kubernetes, Observability, Infrastructure as Code, and Scalable Systems**
+- 🎓 **B.Tech in Computer Science & Information Technology**, ITER, Siksha 'O' Anusandhan University
+- 💼 **Product Development Intern at Dayforce**: built HCM components, wrote unit and automation tests, and worked in Agile teams with code reviews and debugging
+- ☁️ Building hands-on projects with **AWS, Docker, Terraform, Kubernetes, Prometheus, and Grafana**
+- 🧪 Experienced with **Unit Testing, SpecFlow Automation, Functional & Regression Testing**
+- 🚀 Currently deepening my knowledge of **Cloud-Native Architecture, Observability, Infrastructure as Code, and Scalable Systems**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming Languages
+<div align="center">
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,cs,cpp,c,javascript" />
-  <img src="https://skillicons.dev/icons?i=ruby,python,go" />
-</p>
+#### 💻 Languages
 
----
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+<img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" />
 
-### 🌐 Web & Application Development
+#### 🌐 Frameworks & Web
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,nodejs,express" />
-  <img src="https://skillicons.dev/icons?i=rails" />
-</p>
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white" />
 
-<p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-</p>
+#### 🗄️ Databases & Analytics
 
----
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/DAX-000000?style=for-the-badge&logo=microsoft&logoColor=white" />
 
-### 🗄️ Databases & Data Analytics
+#### ☁️ Cloud, DevOps & Infrastructure
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-</p>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
+<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 
-<p>
-  <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/DAX-000000?style=for-the-badge&logo=microsoft&logoColor=white"/>
-</p>
+#### 📊 Monitoring & Testing
 
----
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+<img src="https://img.shields.io/badge/SpecFlow-5C2D91?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Katalon-00AEEF?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Unit%20Testing-6DB33F?style=for-the-badge&logoColor=white" />
 
-### ☁️ Cloud, DevOps & Infrastructure
+#### ⚙️ Hardware & IoT
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,aws,docker,terraform,ansible,kubernetes,git,github,gitlab,jenkins,githubactions" />
-</p>
+<img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" />
+<img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
 
----
-
-### 📊 Monitoring & Observability
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/icon/color/prometheus-icon-color.svg" width="48" title="Prometheus" />
-  <img src="https://www.svgrepo.com/show/448228/grafana.svg" width="48" title="Grafana" />
-  <img src="https://awsfundamentals.com/assets/aws-icons/Arch_Amazon-EventBridge_64.svg" width="48" title="Amazon EventBridge" />
-  <img src="https://cdn.simpleicons.org/jira/0052CC" width="48" title="Jira" />
-</p>
-
----
-
-### 🧪 Testing & Quality
-
-<p>
-  <img src="https://img.shields.io/badge/Unit%20Testing-6DB33F?style=for-the-badge&logo=checkmarx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SpecFlow-5C2D91?style=for-the-badge&logo=.net&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Katalon-00AEEF?style=for-the-badge&logoColor=white"/>
-</p>
-
----
-
-### ⚙️ Hardware & IoT
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
-</p>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### ☸️ Kubernetes Monitoring 
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-**Minikube • Docker • Kubernetes • Prometheus • Grafana**
+### ☸️ Kubernetes Monitoring
+**`Minikube` `Docker` `Kubernetes` `Prometheus` `Grafana`**
 
-* Deployed a containerized application on Kubernetes using Deployments and Services.
-* Configured **Prometheus** for application and cluster monitoring.
-* Built **Grafana dashboards** for visualizing system and application metrics.
-* Practiced Kubernetes networking, service discovery, containerization, and observability.
+- Deployed a containerized app using Deployments and Services
+- Configured **Prometheus** for application and cluster monitoring
+- Built **Grafana dashboards** for system and app metrics
+- Practiced networking, service discovery, and observability
 
----
+    </td>
+    <td width="50%" valign="top">
 
-### ☁️ Multi-Environment AWS VPC using Terraform
+### ☁️ Multi-Environment AWS VPC
+**`AWS` `Terraform` `Infrastructure as Code`**
 
-**AWS • Terraform • Infrastructure as Code**
+- Designed separate **Development, Staging, and Production** VPCs
+- Built reusable Terraform modules to provision cloud infrastructure
+- Applied IaC practices for consistent, repeatable deployments
 
-* Designed separate **Development, Staging, and Production** VPC environments.
-* Used reusable Terraform modules to provision cloud infrastructure.
-* Applied Infrastructure-as-Code practices for consistent and repeatable deployments.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
----
+### 🐳 Seminar Attendance Web App
+**`AWS EC2` `Docker` `Terraform` `Nginx` `Node.js` `MySQL` `Bash`**
 
-### 🐳 Seminar Attendance Web Application
+- Built and deployed a two-tier web app on AWS EC2
+- Containerized services with Docker
+- Automated provisioning with Terraform
+- Configured Nginx as a reverse proxy for the Node.js backend
+- Scripted deployment tasks in Bash
 
-**AWS • EC2 • Docker • Terraform • Nginx • Node.js • MySQL • Bash**
-
-* Built and deployed a two-tier web application on AWS EC2.
-* Containerized application services using Docker.
-* Automated infrastructure provisioning using Terraform.
-* Configured Nginx as a reverse proxy for the Node.js backend.
-* Used Bash scripting to automate deployment and infrastructure tasks.
-
----
+    </td>
+    <td width="50%" valign="top">
 
 ### 📊 Smart Healthcare Insights
+**`Power BI` `DAX` `Data Analytics`**
 
-**Power BI • DAX • Data Analytics**
+- Developed an interactive healthcare analytics dashboard
+- Created DAX measures for business and clinical insights
+- Designed visuals to track trends and key KPIs
 
-* Developed an interactive healthcare analytics dashboard.
-* Created DAX measures for meaningful business and healthcare insights.
-* Designed visualizations to analyze trends and key performance indicators.
-
----
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
 ### 🏦 Banking Management System
+**`Java` `JDBC` `Oracle Database`**
 
-**Java • JDBC • Oracle Database**
+- Built a Java-based banking application
+- Integrated Oracle Database using JDBC
+- Implemented database-driven workflows for banking operations
 
-* Developed a Java-based banking management application.
-* Integrated Oracle Database using JDBC.
-* Implemented database-driven operations for managing banking workflows.
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
 ---
 
-## 🧠 Areas of Interest
+## 🧠 Learning Path
 
 ```text
 Software Development
@@ -177,18 +175,28 @@ Observability → Prometheus → Grafana → Reliability
         ↓
 Testing → Unit Testing → Automation → Quality
 ```
+
 ---
 
-## 📊 GitHub Insights
+## 📊 GitHub Stats
 
-<p align="center">
-  <img 
-    src="https://streak-stats.demolab.com?user=Pnarayan-3&theme=tokyonight&hide_border=true" 
-    width="495" 
-    alt="GitHub Contribution Streak"
-  />
-</p>
+<div align="center">
 
-<p align="center">
-  <b>✨ Build. Automate. Learn. Improve. ✨</b>
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Pnarayan-3&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pnarayan-3&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Pnarayan-3&theme=tokyonight&hide_border=true" width="495" alt="GitHub Streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+**✨ Build. Automate. Learn. Improve. ✨**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0077B6&height=120&section=footer" width="100%" />
+
+</div>
